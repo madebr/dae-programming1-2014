@@ -1,0 +1,37 @@
+//-----------------------------------------------------------------
+// Game Skeleton Resources
+// RC Source - ObjectsAll.rc - version v2_14 sept 2014 
+//-----------------------------------------------------------------
+
+//-----------------------------------------------------------------
+// Include Files
+//-----------------------------------------------------------------
+#include "ObjectsResource.h"
+
+//-----------------------------------------------------------------
+// Icons
+//-----------------------------------------------------------------
+
+IDB_DAE			IMAGE		"./Resources/DAE.png"
+IDB_HEARTEMPTY	IMAGE		"./Resources/EmptyHeart.bmp"
+IDB_HEARTFULL	IMAGE		"./Resources/FullHeart.bmp"
+IDB_MICROSOFT	IMAGE		"./Resources/DoYouKnowThem.jpg"
+
+IDB_BLUERELEASEDBUTTON	IMAGE		"./Resources/Kenney/blue_button01.png"
+IDB_BLUEPRESSEDBUTTON	IMAGE		"./Resources/Kenney/blue_button00.png"
+
+IDB_CONTROL_UP			IMAGE		"./Resources/freeiconsdownload/Up.png"
+IDB_CONTROL_RIGHT		IMAGE		"./Resources/freeiconsdownload/Right.png"
+IDB_CONTROL_DOWN		IMAGE		"./Resources/freeiconsdownload/Down.png"
+IDB_CONTROL_LEFT		IMAGE		"./Resources/freeiconsdownload/Left.png"
+IDB_CONTROL_RIGHTUP		IMAGE		"./Resources/freeiconsdownload/RightUp.png"
+IDB_CONTROL_RIGHTDOWN	IMAGE		"./Resources/freeiconsdownload/RightDown.png"
+IDB_CONTROL_LEFTDOWN	IMAGE		"./Resources/freeiconsdownload/LeftDown.png"
+IDB_CONTROL_LEFTUP		IMAGE		"./Resources/freeiconsdownload/LeftUp.png"
+
+IDB_KENNEY_RELEASEDUP		IMAGE	"./Resources/Kenney/ReleasedUp.png"
+IDB_KENNEY_PRESSEDUP		IMAGE	"./Resources/Kenney/PressedUp.png"
+IDB_KENNEY_RELEASEDDOWN		IMAGE	"./Resources/Kenney/ReleasedDown.png"
+IDB_KENNEY_PRESSEDDOWN		IMAGE	"./Resources/Kenney/PressedDown.png"
+IDB_KENNEY_RELEASEDDEFAULT	IMAGE	"./Resources/Kenney/ReleasedDefault.png"
+IDB_KENNEY_PRESSEDDEFAULT	IMAGE	"./Resources/Kenney/PressedDefault.png"

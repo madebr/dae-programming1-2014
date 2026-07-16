@@ -1,0 +1,2 @@
+add_executable(01_Explore 01_Explore.cpp)
+target_link_libraries(01_Explore PRIVATE ImprovedDaeEngine 01_Explore_dll)

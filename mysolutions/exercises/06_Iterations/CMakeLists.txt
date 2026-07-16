@@ -1,0 +1,2 @@
+add_executable(06_Iterations 06_Iterations.cpp)
+target_link_libraries(06_Iterations PRIVATE ImprovedDaeEngine 06_Iterations_dll)

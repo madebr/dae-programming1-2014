@@ -1,0 +1,2 @@
+add_executable(08_MethodsAdv 08_MethodsAdv.cpp)
+target_link_libraries(08_MethodsAdv PRIVATE ImprovedDaeEngine 08_MethodsAdv_dll)

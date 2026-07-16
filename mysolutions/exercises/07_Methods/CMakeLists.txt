@@ -1,0 +1,2 @@
+add_executable(07_Methods 07_Methods.cpp)
+target_link_libraries(07_Methods PRIVATE ImprovedDaeEngine 07_Methods_dll)

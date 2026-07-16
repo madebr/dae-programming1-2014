@@ -1,0 +1,2 @@
+add_executable(05_Selections 05_Selections.cpp)
+target_link_libraries(05_Selections PRIVATE ImprovedDaeEngine 05_Selections_dll)

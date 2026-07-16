@@ -1,0 +1,4 @@
+
+#include "MethodsAdvResource.h"
+
+IDB_TICTACTOE		IMAGE		"./Resources/Bke.jpg"

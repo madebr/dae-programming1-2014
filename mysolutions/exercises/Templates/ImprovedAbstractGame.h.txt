@@ -1,0 +1,19 @@
+#pragma once
+#include "ImprovedAbstractGame.h"
+
+#include "UUUUApi.h"
+
+class UUUUUDLL_API XXXX :
+	public ImprovedAbstractGame
+{
+public:
+	XXXX();
+	virtual ~XXXX();
+
+	virtual void Initialize(GameSettings &gameSettings) override;
+	virtual void Start() override;
+	virtual void End() override;
+	virtual void Tick(double deltaTime) override;
+	virtual void Draw(RECT rect) override;
+};
+

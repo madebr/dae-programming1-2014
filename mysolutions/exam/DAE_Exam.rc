@@ -1,0 +1,19 @@
+//-----------------------------------------------------------------
+// Game Skeleton Resources
+// RC Source - DAE_Exam.rc - version v2_14 sept 2014 
+//-----------------------------------------------------------------
+
+//-----------------------------------------------------------------
+// Include Files
+//-----------------------------------------------------------------
+#include "Resource.h"
+
+//-----------------------------------------------------------------
+// Icons
+//-----------------------------------------------------------------
+IDI_BIG			ICON         "big.ico"
+IDI_SMALL		ICON         "small.ico"
+
+IDB_BLUEEYES	IMAGE		"Resources/BlueEyes.png"
+IDB_ORANGEEYES	IMAGE		"Resources/OrangeEyes.png"
+IDB_YELLOWEYES	IMAGE		"Resources/YellowEyes.png"

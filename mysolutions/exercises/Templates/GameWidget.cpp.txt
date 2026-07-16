@@ -1,0 +1,38 @@
+#include "XXXX.h"
+
+
+XXXX::XXXX()
+{
+}
+
+XXXX::~XXXX()
+{
+}
+
+void XXXX::ApplyBounds()
+{
+
+}
+
+void XXXX::Tick(double deltaTime)
+{
+
+}
+
+void XXXX::Draw(RECT r)
+{
+	auto *const ge = GameEngine::GetSingleton();
+}
+
+POINT XXXX::SizeHint(POINT sizehint)
+{
+	POINT res = GameWidget::SizeHint(sizehint);
+	auto tip = GetSizingTip();
+
+	res.x += 0;
+	res.x = std::max(res.x, sizehint.x);
+
+	res.y += 0;
+	res.y = std::max(res.y, sizehint.y);
+	return res;
+}

@@ -1,0 +1,2 @@
+add_executable(02_Variables 02_Variables.cpp)
+target_link_libraries(02_Variables PRIVATE ImprovedDaeEngine 02_Variables_dll)

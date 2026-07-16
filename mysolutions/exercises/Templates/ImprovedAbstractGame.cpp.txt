@@ -1,0 +1,53 @@
+#include "XXXX.h"
+
+XXXX::XXXX()
+{
+}
+
+XXXX::~XXXX()
+{
+}
+
+#define WIDTH  640
+#define HEIGHT 480
+
+void XXXX::Initialize(GameSettings &gameSettings)
+{
+	this->EnableFps(true);
+	gameSettings.SetWindowTitle(String("XXXX - Anonymous, Maarten - Engineering"));
+	gameSettings.SetWindowWidth(WIDTH);
+	gameSettings.SetWindowHeight(HEIGHT);
+	gameSettings.EnableConsole(false);
+	gameSettings.EnableVSync(true);
+	gameSettings.EnableAntiAliasing(false);
+}
+
+void XXXX::Start()
+{
+	COLOR bg{ WHITE };
+
+	GameWidgetLayout *layout = new HGameWidgetLayout;
+	layout->SetOuterBounds(POINT{ 0, 0 }, POINT{ WIDTH, HEIGHT });
+	layout->SetBorder(0);
+
+	layout->SetInnerBorder(0);
+
+	layout->AppendGameWidget((new YYYY)->SetBackground(bg)->SetBorder(0));
+
+	this->AppendGameWidget(layout);
+}
+
+void XXXX::End()
+{
+
+}
+
+void XXXX::Tick(double deltaTime)
+{
+	auto *ge = GameEngine::GetSingleton();
+}
+
+void XXXX::Draw(RECT rect)
+{
+	auto *ge = GameEngine::GetSingleton();
+}

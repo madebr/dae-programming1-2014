@@ -1,0 +1,12 @@
+#extrainclude "SelectionsApi.h"
+
+"Resources/Down.png"				IDB_DOWN
+"Resources/Press.png"				IDB_PRESS
+"Resources/Release.png"				IDB_RELEASE
+
+"Resources/Kenney/dieWhite1.png"	IDB_DIEWHITE1
+"Resources/Kenney/dieWhite2.png"	IDB_DIEWHITE2
+"Resources/Kenney/dieWhite3.png"	IDB_DIEWHITE3
+"Resources/Kenney/dieWhite4.png"	IDB_DIEWHITE4
+"Resources/Kenney/dieWhite5.png"	IDB_DIEWHITE5
+"Resources/Kenney/dieWhite6.png"	IDB_DIEWHITE6
