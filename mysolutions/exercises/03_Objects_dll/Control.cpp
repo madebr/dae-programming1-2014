@@ -5,10 +5,13 @@
 #include "ObjectsResource.h"
 
 Control::Control()
+	: m_buttons(nullptr)
+	, state(CONTROLSTATE_NONE)
+	, m_left(0)
+	, m_top(0)
+	, m_btnWidth(0)
+	, m_btnHeight(0)
 {
-	this->state = CONTROLSTATE_NONE;
-
-
 	updateButtonDimensions();
 }
 

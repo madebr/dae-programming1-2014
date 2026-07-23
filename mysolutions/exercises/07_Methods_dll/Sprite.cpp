@@ -41,7 +41,7 @@ void SharedSprite::Paint(POINT p, unsigned i)
 
 POINT SharedSprite::GetSize()
 {
-	return POINT{ m_bmp.GetWidth() / m_cols, m_bmp.GetHeight() / m_rows };
+	return POINT{ static_cast<LONG>(m_bmp.GetWidth() / m_cols), static_cast<LONG>(m_bmp.GetHeight() / m_rows) };
 }
 
 unsigned SharedSprite::GetNbFrames()

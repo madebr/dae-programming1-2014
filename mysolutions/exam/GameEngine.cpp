@@ -3613,12 +3613,12 @@ int HitOutline::Raycast(DOUBLE2 p, DOUBLE2 v, double maxLambda, HIT* hitArr, int
 
 			//create two AABB, and check if there is an opening between them
 			//reduces the raycast time for large amounts of lines
-			r1.left		=std::min(p1.x,p2.x);
-			r1.top		=std::min(p1.y,p2.y);
+			r1.left		= std::min(p1.x,p2.x);
+			r1.top		= std::min(p1.y,p2.y);
 			r1.right	= std::max(p1.x,p2.x);
 			r1.bottom	= std::max(p1.y,p2.y);
-			r2.left		=std::min(q1.x,q2.x);
-			r2.top		=std::min(q1.y,q2.y);
+			r2.left		= std::min(q1.x,q2.x);
+			r2.top		= std::min(q1.y,q2.y);
 			r2.right	= std::max(q1.x,q2.x);
 			r2.bottom	= std::max(q1.y,q2.y);
 
@@ -4892,7 +4892,7 @@ int Audio::GetDuration() const
 
 void Audio::SetVolume(int volume)
 {
-	m_Volume =std::min(100, std::max(0, volume));	// values below 0 and above 100 are trimmed to 0 and 100, respectively
+	m_Volume = std::min(100, std::max(0, volume));	// values below 0 and above 100 are trimmed to 0 and 100, respectively
 
 	QueueVolumeCommand(volume);
 }

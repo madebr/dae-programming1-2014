@@ -1,2 +1,2 @@
-add_executable(03_Objects 03_Objects.cpp)
+add_executable(03_Objects WIN32 03_Objects.cpp)
 target_link_libraries(03_Objects PRIVATE ImprovedDaeEngine 03_Objects_dll)

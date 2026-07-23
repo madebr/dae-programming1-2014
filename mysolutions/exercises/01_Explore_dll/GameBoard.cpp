@@ -34,7 +34,7 @@ void GameBoard::Draw(RECT r)
 		}
 	}
 	ge->SetColor(BLACK);
-	ge->DrawRect(RECT{ innerbounds.left, innerbounds.top, innerbounds.left + m_nb * width, innerbounds.top + m_nb * width });
+	ge->DrawRect(RECT{ innerbounds.left, innerbounds.top, static_cast<LONG>(innerbounds.left + m_nb * width), static_cast<LONG>(innerbounds.top + m_nb * width) });
 
 }
 

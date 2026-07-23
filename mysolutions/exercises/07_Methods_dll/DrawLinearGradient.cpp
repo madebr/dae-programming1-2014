@@ -4,7 +4,7 @@
 DrawLinearGradient::DrawLinearGradient(unsigned wx, unsigned wy, COLOR c1, COLOR c2) :
 m_c1(c1), m_c2(c2)
 {
-	m_size = POINT{ wx, wy };
+	m_size = POINT{ static_cast<LONG>(wx), static_cast<LONG>(wy) };
 }
 
 DrawLinearGradient::~DrawLinearGradient()
@@ -35,7 +35,7 @@ void DrawLinearGradient::Draw(RECT)
 	auto *const ge = GameEngine::GetSingleton();
 
 	int x = innerbounds.left;
-	for (double cumColor[4] = { m_c1.red, m_c1.green, m_c1.blue, m_c1.alpha }; x < innerbounds.right; x++, cumColor[0] += dc[0], cumColor[1] += dc[1], cumColor[2] += dc[2], cumColor[3] += dc[3])
+	for (double cumColor[4] = { static_cast<double>(m_c1.red), static_cast<double>(m_c1.green), static_cast<double>(m_c1.blue), static_cast<double>(m_c1.alpha) }; x < innerbounds.right; x++, cumColor[0] += dc[0], cumColor[1] += dc[1], cumColor[2] += dc[2], cumColor[3] += dc[3])
 	{
 		ge->SetColor(COLOR(static_cast<unsigned char>(cumColor[0]), static_cast<unsigned char>(cumColor[1]), static_cast<unsigned char>(cumColor[2]), static_cast<unsigned char>(cumColor[3])));
 		ge->DrawLine(x, innerbounds.top, x, innerbounds.bottom);

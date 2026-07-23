@@ -46,7 +46,7 @@ void DAE_Exam::GameStart()
 	for (unsigned i = 0; i < sizeof(colors) / sizeof(*colors); ++i)
 	{
 		for (unsigned j = 0; j < 2; ++j)
-			m_eyes.push_back(new Eye(colors[i], 10 + rand() % 20, POINT{ 235 + j * 170, 120 + i * 80 }));
+			m_eyes.push_back(new Eye(colors[i], 10 + rand() % 20, POINT{ static_cast<LONG>(235 + j * 170), static_cast<LONG>(120 + i * 80) }));
 	}
 }
 

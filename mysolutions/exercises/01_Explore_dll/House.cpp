@@ -36,7 +36,7 @@ void House::Draw(RECT r)
 
 	POINT p1{ innerbounds.left,  innerbounds.bottom };
 	POINT p2{ innerbounds.right, innerbounds.bottom };
-	POINT p3{ innerbounds.right, innerbounds.bottom - wallHeight };
+	POINT p3{ innerbounds.right, static_cast<LONG>(innerbounds.bottom - wallHeight) };
 	POINT p4{ innerbounds.left, p3.y };
 	POINT roof{(innerbounds.left + innerbounds.right)/2, innerbounds.top};
 

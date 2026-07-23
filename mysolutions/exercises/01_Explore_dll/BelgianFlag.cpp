@@ -34,7 +34,7 @@ void BelgianFlag::Draw(RECT r)
 
 	//Draw pole
 	POINT fp1{ innerbounds.left, innerbounds.top };
-	POINT fp2{ innerbounds.left + POLEWIDTH * ibWidth / (POLEWIDTH + FLAGWIDTH),
+	POINT fp2{ static_cast<LONG>(innerbounds.left + POLEWIDTH * ibWidth / (POLEWIDTH + FLAGWIDTH)),
 		innerbounds.bottom };
 	ge->SetColor(COLOR{0, 100, 0});
 	ge->FillRect(fp1, fp2);
@@ -45,12 +45,12 @@ void BelgianFlag::Draw(RECT r)
 
 	//Draw flag
 	POINT bfp1{ fp2.x, innerbounds.top };
-	POINT bfp2{bfp1.x + flagWidth_3, innerbounds.top + flagHeight};
+	POINT bfp2{static_cast<LONG>(bfp1.x + flagWidth_3), static_cast<LONG>(innerbounds.top + flagHeight)};
 	ge->SetColor(BLACK);
 	ge->FillRect(bfp1, bfp2);
 
 	POINT yfp1{ bfp2.x, innerbounds.top };
-	POINT yfp2{ yfp1.x + flagWidth_3, bfp2.y};
+	POINT yfp2{ static_cast<LONG>(yfp1.x + flagWidth_3), bfp2.y};
 	ge->SetColor(YELLOW);
 	ge->FillRect(yfp1, yfp2);
 

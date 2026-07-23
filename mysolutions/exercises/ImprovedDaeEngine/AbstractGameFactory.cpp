@@ -1,6 +1,6 @@
 #include "AbstractGameFactory.h"
 
-AG_Iterator::AG_Iterator(void *parent, unsigned pos) : m_parent(parent), m_pos(pos)
+AG_Iterator::AG_Iterator(AGFactory*parent, unsigned pos) : m_parent(parent), m_pos(pos)
 {
 }
 

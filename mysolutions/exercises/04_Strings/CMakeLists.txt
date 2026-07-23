@@ -1,2 +1,2 @@
-add_executable(04_Strings 04_Strings.cpp)
+add_executable(04_Strings WIN32 04_Strings.cpp)
 target_link_libraries(04_Strings PRIVATE ImprovedDaeEngine 04_Strings_dll)

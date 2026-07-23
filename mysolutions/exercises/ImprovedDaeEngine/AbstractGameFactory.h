@@ -7,13 +7,13 @@ class AbstractGame;
 
 class DAEDLL_API AG_Iterator {
 public:
-	AG_Iterator(void *parent, unsigned pos);
+	AG_Iterator(AGFactory*parent, unsigned pos);
 public:
 	AbstractGame *operator*();
 	bool operator!=(const AG_Iterator &lhs) const;
 	AG_Iterator &operator++();
 private:
-	void *m_parent;
+	AGFactory *m_parent;
 	unsigned m_pos;
 };
 

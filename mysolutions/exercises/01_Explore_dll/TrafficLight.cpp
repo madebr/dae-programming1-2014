@@ -35,7 +35,7 @@ void TrafficLight::Draw(RECT r)
 	auto *const ge = GameEngine::GetSingleton();
 
 	ge->SetColor(BLACK);
-	const unsigned centerx = innerbounds.left + std::max(LIGHTWIDTH, POLEWIDTH) / 2;
+	const int centerx = innerbounds.left + std::max(LIGHTWIDTH, POLEWIDTH) / 2;
 
 	POINT lp1{ centerx - LIGHTWIDTH / 2, innerbounds.top };
 	POINT lp2{ lp1.x + LIGHTWIDTH, lp1.y + LIGHTHEIGHT };
@@ -52,7 +52,7 @@ void TrafficLight::Draw(RECT r)
 	COLOR orange{ ORANGE };
 	orange.alpha = m_active & ORANGEFLAG ? 255 : 100;
 
-	const unsigned dlcy = LIGHTHEIGHT / 3;
+	const int dlcy = LIGHTHEIGHT / 3;
 	POINT cc1{ centerx, lp1.y + dlcy / 2 };
 	POINT cc2{ centerx, cc1.y + dlcy };
 	POINT cc3{ centerx, cc2.y + dlcy };

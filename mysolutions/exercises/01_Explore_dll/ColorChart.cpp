@@ -40,7 +40,7 @@ void ColorChart::Draw(RECT r)
 	for (unsigned i = 0, x = innerbounds.left, xn = x + ITEMWIDTH; i < m_colors.size(); ++i, ++it, x = xn, xn += ITEMWIDTH)
 	{
 		ge->SetColor(*it);
-		ge->FillRect(POINT{ x, innerbounds.top }, POINT{ xn, innerbounds.bottom });
+		ge->FillRect(POINT{ static_cast<LONG>(x), innerbounds.top }, POINT{ static_cast<LONG>(xn), innerbounds.bottom });
 	}
 	ge->SetColor(BLACK);
 	ge->DrawRect(innerbounds);

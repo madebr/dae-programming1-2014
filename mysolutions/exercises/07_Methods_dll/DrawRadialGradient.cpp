@@ -33,7 +33,7 @@ void DrawRadialGradient::Draw(RECT)
 
 	POINT c = GetCenter();
 	unsigned r = 1;
-	for (double cumColor[4] = { m_c1.red, m_c1.green, m_c1.blue, m_c1.alpha }; r < m_radius; ++r, cumColor[0] += dc[0], cumColor[1] += dc[1], cumColor[2] += dc[2], cumColor[3] += dc[3])
+	for (double cumColor[4] = { static_cast<double>(m_c1.red), static_cast<double>(m_c1.green), static_cast<double>(m_c1.blue), static_cast<double>(m_c1.alpha) }; r < m_radius; ++r, cumColor[0] += dc[0], cumColor[1] += dc[1], cumColor[2] += dc[2], cumColor[3] += dc[3])
 	{
 		ge->SetColor(COLOR(static_cast<unsigned char>(cumColor[0]), static_cast<unsigned char>(cumColor[1]), static_cast<unsigned char>(cumColor[2]), static_cast<unsigned char>(cumColor[3])));
 		ge->DrawEllipse(c.x, c.y, r, r);

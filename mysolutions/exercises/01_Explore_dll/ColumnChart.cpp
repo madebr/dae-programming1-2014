@@ -48,7 +48,7 @@ void ColumnChart::Draw(RECT r)
 	{
 		ge->SetColor(colors[i % sizeof(colors)]);
 		auto top = bottom_graph - it->second;
-		ge->FillRect(POINT{ x, top }, POINT{ xn, bottom_graph });
+		ge->FillRect(POINT{ static_cast<LONG>(x), static_cast<LONG>(top) }, POINT{ static_cast<LONG>(xn), static_cast<LONG>(bottom_graph) });
 		ge->SetColor(WHITE);
 		auto s = String(it->second);
 		auto ss = s.DrawSize();

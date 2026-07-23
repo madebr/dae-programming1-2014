@@ -37,10 +37,10 @@ void Dice::Draw(RECT)
 	ge->SetColor(WHITE);
 	unsigned dp = DICEWIDTH / 4;
 	POINT eyes[5];
-	eyes[0] = POINT{ r.left + dp, r.top + dp };
-	eyes[2] = POINT{ eyes[0].x + dp, eyes[0].y + dp };
-	eyes[1] = POINT{ eyes[2].x + dp, eyes[0].y };
-	eyes[4] = POINT{ eyes[1].x, eyes[2].y + dp };
+	eyes[0] = POINT{ static_cast<LONG>(r.left + dp), static_cast<LONG>(r.top + dp) };
+	eyes[2] = POINT{ static_cast<LONG>(eyes[0].x + dp), static_cast<LONG>(eyes[0].y + dp) };
+	eyes[1] = POINT{ static_cast<LONG>(eyes[2].x + dp), static_cast<LONG>(eyes[0].y) };
+	eyes[4] = POINT{ eyes[1].x, static_cast<LONG>(eyes[2].y + dp) };
 	eyes[3] = POINT{ eyes[0].x, eyes[4].y };
 	for (unsigned i = 0; i < sizeof(eyes) / sizeof(POINT); ++i)
 		ge->FillEllipse(eyes[i], CIRCLERADIUS, CIRCLERADIUS);

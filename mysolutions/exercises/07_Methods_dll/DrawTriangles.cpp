@@ -23,9 +23,9 @@ void DrawTriangles::Tick(double deltaTime)
 void DrawTriangles::DrawTriangle(unsigned x, unsigned y, unsigned width, unsigned height)
 {
 	auto *const ge = GameEngine::GetSingleton();
-	POINT p1{ x, y };
-	POINT p2{ x + width, y };
-	POINT p3{ (p1.x + p2.x) / 2, y - height };
+	POINT p1{ static_cast<LONG>(x), static_cast<LONG>(y) };
+	POINT p2{ static_cast<LONG>(x + width), static_cast<LONG>(y) };
+	POINT p3{ (p1.x + p2.x) / 2, static_cast<LONG>(y - height) };
 	ge->DrawLine(p1, p2);
 	ge->DrawLine(p1, p3);
 	ge->DrawLine(p2, p3);

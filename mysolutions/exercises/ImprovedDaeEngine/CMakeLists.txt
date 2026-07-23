@@ -44,6 +44,5 @@ target_include_directories(ImprovedDaeEngine PUBLIC "$<BUILD_INTERFACE:${CMAKE_C
 target_link_libraries(ImprovedDaeEngine PRIVATE msimg32 winmm d2d1 windowscodecs dwrite)
 set_property(TARGET ImprovedDaeEngine PROPERTY DEFINE_SYMBOL IMPROVEDDAEENGINEDLL_EXPORTS)
 set_property(TARGET ImprovedDaeEngine PROPERTY PREFIX "")
-
 add_library(ImprovedDaeEngine_Headers INTERFACE)
 target_include_directories(ImprovedDaeEngine_Headers INTERFACE "$<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}>")
